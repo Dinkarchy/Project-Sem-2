@@ -1,0 +1,266 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:#111;
+}
+
+.logo{
+
+    color:#ff0000;
+
+    font-size:32px;
+
+    font-weight:bold;
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:25px;
+}
+
+nav a:hover{
+
+    color:red;
+}
+
+
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px 8%;
+}
+
+.hero-content h1{
+
+    color:red;
+
+    font-size:60px;
+}
+
+.hero-content p{
+
+    margin-top:20px;
+
+    color:#ccc;
+
+    font-size:20px;
+}
+
+
+#shop-btn{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+}
+
+
+.hero-image img{
+
+    width:500px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 30px red;
+}
+
+
+
+#products{
+
+    padding:70px 8%;
+}
+
+#products h2{
+
+    text-align:center;
+
+    color:red;
+
+    margin-bottom:40px;
+}
+
+
+.product-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+}
+
+
+.product-card{
+
+    width:300px;
+
+    background:#111;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.product-card:hover{
+
+    transform:translateY(-10px);
+
+    transition:0.4s;
+
+    box-shadow:0 0 20px red;
+}
+
+
+.product-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+}
+
+
+.product-card h3{
+
+    margin-top:20px;
+}
+
+
+.product-card p{
+
+    margin:10px 0;
+
+    color:#ccc;
+}
+
+
+.product-card h4{
+
+    color:red;
+}
+
+
+.buy-btn{
+
+    margin-top:15px;
+
+    padding:12px 25px;
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+}
+
+
+
+#about{
+
+    padding:70px;
+
+    text-align:center;
+}
+
+#about h2{
+
+    color:red;
+
+    margin-bottom:20px;
+}
+
+
+#about p{
+
+    color:#ccc;
+
+    font-size:20px;
+}
+
+
+
+footer{
+
+    background:#111;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+footer h2{
+
+    color:red;
+}
+
+
+.social-icons{
+
+    margin:20px;
+}
+
+
+.social-icons i{
+
+    font-size:30px;
+
+    margin:0 15px;
+
+    cursor:pointer;
+}
+
+.social-icons i:hover{
+
+    color:red;
+}
